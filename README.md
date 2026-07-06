@@ -1,4 +1,4 @@
-#KÜYÜPHANE YÖNETİM SİSTEMİ
+#KÜTÜPHANE YÖNETİM SİSTEMİ
 **Projenin Amacı:** "Bu proje, Bilgisayar Mühendisliği 1. sınıf yaz döneminde kendimi geliştirmek ve nesne yönelimli programlama (OOP) mantığını kavramak için geliştirdiğim bir kütüphane otomasyonudur.
 ##1.Gün:6 Temmuz 2026
 *Bugün projemde sınıflarımı oluşturdum ve field eklemelerimi yaptım.
