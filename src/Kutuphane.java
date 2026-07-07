@@ -12,5 +12,30 @@ public class Kutuphane {
     }
     kitap.iadeAl();
    }
+   public void kitapEkle(Kitap kitap){
+       kitaplar.add(kitap);
+
+   }
+   public void uyeEkle(Uye uye){
+       uyeler.add(uye);
+   }
+   public Kitap kitapAra(String isbn){
+       for(int i=0;i< kitaplar.size();i++){
+           Kitap k=kitaplar.get(i);
+
+           if(k.getISBN().equals(isbn)){
+               return  k;
+           }
+
+
+       }
+       return null;
+   }
+   public void kitapListele(){
+       for(int i=0;i< kitaplar.size();i++){
+           Kitap k=kitaplar.get(i);
+           System.out.println(k);
+       }
+   }
 
 }

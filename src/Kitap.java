@@ -22,7 +22,7 @@ public class Kitap {
     public String getBaslik(){
         return baslik;
     }
-    public String ISBN(){
+    public String getISBN(){
         return ISBN;
     }
     public int getSayfaSayisi(){
@@ -45,5 +45,8 @@ public class Kitap {
     }
     public void iadeAl(){
         this.musaitMi=true;
+    }
+    public String toString(){
+        return baslik+" "+yazar+" ";
     }
 }
