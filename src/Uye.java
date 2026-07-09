@@ -1,3 +1,5 @@
+import java.util.ArrayList;
+
 public abstract class Uye {
     private String isim;
     private  String TC;
@@ -7,6 +9,13 @@ public abstract class Uye {
     public Uye(String isim,String TC){
         this.isim=isim;
         this.TC=TC;
+    }
+private ArrayList<Kitap>oduncAlinanKitaplar=new ArrayList<>();
+    public   void kitapOduncAl(Kitap kitap){
+        oduncAlinanKitaplar.add(kitap);
+    }
+    public void kitapTeslim(Kitap kitap){
+        oduncAlinanKitaplar.remove(kitap);
     }
     public String getIsim(){
         return isim;
@@ -23,9 +32,18 @@ public void gecGetirdi(){
             this.yasakli=true;
         }
 }
+
+    public boolean isYasakli() {
+        return yasakli;
+    }
+    public int oduncAlinanKitapSayisi(){
+        return oduncAlinanKitaplar.size();
+    }
+
     public abstract int izinVerilenGunSayisi();
-    public abstract void kitapTeslim();
-    public abstract  void kitapOduncAl();
+    public abstract int maxKitapSayisi();
+
+
 
 
 }

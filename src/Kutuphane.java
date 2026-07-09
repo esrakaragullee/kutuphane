@@ -17,6 +17,7 @@ public class Kutuphane {
 
    }
    public void uyeEkle(Uye uye){
+
        uyeler.add(uye);
    }
    public Kitap kitapAra(String isbn){
@@ -36,6 +37,15 @@ public class Kutuphane {
            Kitap k=kitaplar.get(i);
            System.out.println(k);
        }
+   }
+   public void oduncVer(Kitap kitap,Uye uye){
+if(kitap.isMusaitMi()&&!uye.isYasakli()&&uye.oduncAlinanKitapSayisi()< uye.maxKitapSayisi()){
+    kitap.oduncVer();
+    uye.kitapOduncAl(kitap);
+}
+else {
+    System.out.println("ODUNC VERME ISLEMI BASARISIZ!");
+}
    }
 
 }
