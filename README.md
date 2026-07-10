@@ -23,3 +23,8 @@ otomasyon projesi. Proje hâlâ geliştirme aşamasında.
 *Uye sınıfında max kitap sayısı oluşturdum ve akademisyen ve öğrenci için kendilerine göre override ettim.
 *Kütüphane sınıfına ödünç verme metotunu ekledim.
 
+##4.Gün: 10 Temmuz 2026
+*Bugün projemdeki kütüphane sınıfına üye listeleme ve üye arama metotlarını ekledim.
+*Switch case yapılarını kurdum ve üye ekleme kısmı için  iç içe switch case kullandım.Akademisyen için 1 ,öğrenci için 2 nin seçilmesi gerektiğini belirttim.
+*Projemin main sınıfının bir kısmını yazdım.
+
