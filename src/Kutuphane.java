@@ -32,10 +32,25 @@ public class Kutuphane {
        }
        return null;
    }
+   public Uye uyeAra(String tc){
+       for(int i=0;i< uyeler.size();i++)      {
+           Uye uye=uyeler.get(i);
+           if(uye.getTC().equals(tc))      {
+               return uye;
+           }
+       }
+       return null;
+   }
    public void kitapListele(){
        for(int i=0;i< kitaplar.size();i++){
            Kitap k=kitaplar.get(i);
            System.out.println(k);
+       }
+   }
+   public void uyeListele() {
+       for(int i=0;i< uyeler.size();i++)                       {
+           Uye uye=uyeler.get(i);
+           System.out.println(uye);
        }
    }
    public void oduncVer(Kitap kitap,Uye uye){
