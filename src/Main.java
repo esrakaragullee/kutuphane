@@ -61,16 +61,59 @@ break;
             kutuphane.kitapEkle(yenikitap);
 
 break;
-
+        case 3:
+            System.out.println("ODUNC VERILECEK KITABIN ISBN' SINI GIRINIZ:");
+            String kitapIsbn=scanner.nextLine();
+            Kitap oduncKitap=kutuphane.kitapAra(kitapIsbn);
+            System.out.println("ODUNC ALACAK UYENIN TC' SINI GIRINIZ:");
+            String uyeTc=scanner.nextLine();
+            Uye oduncUye=kutuphane.uyeAra(uyeTc);
+            if(oduncUye!=null && oduncKitap!=null){
+                kutuphane.oduncVer(oduncKitap,oduncUye);
+            }
+            else{
+                System.out.println("KITAP VEYA UYE BULUNAMADI.TEKRAR KONTROL EDINIZ!");
+            }
+ break;
         case 4:kutuphane.kitapListele();
 break;
        case 5:kutuphane.uyeListele();
 break;
-
-
-
-
-
+        case 6:
+            System.out.println("ISBN:");
+            String yeniisbn=scanner.nextLine();
+       Kitap bulunanKitap=kutuphane.kitapAra(yeniisbn);
+       if(bulunanKitap!=null){
+           System.out.println(bulunanKitap);
+       }
+       else{
+           System.out.println("ARANAN KITAP BULUNAMADI.");
+       }
+break;
+        case 7:
+            System.out.println("TC:");
+            String yeniTc=scanner.nextLine();
+            Uye bulunanUye= kutuphane.uyeAra(yeniTc);
+            if(bulunanUye!=null){
+                System.out.println(bulunanUye);
+            }
+            else{
+                System.out.println("ARANAN UYE BULUNAMADI.");
+            }
+break;
+        case 8:
+            System.out.println("TESLIM EDILECEK KITABIN ISBN' SINI GIRINIZ:");
+            String iadekitapIsbn = scanner.nextLine();
+            Kitap iadeKitap = kutuphane.kitapAra(iadekitapIsbn);
+            System.out.println("KITABI TESLIM EDECEK UYENIN TC' SINI GIRINIZ:");
+            String iadeuyeTc = scanner.nextLine();
+            Uye iadeUye = kutuphane.uyeAra(iadeuyeTc);
+            if (iadeKitap != null && iadeUye != null) {
+                kutuphane.iadeAl(iadeKitap, iadeUye);
+            } else {
+                System.out.println("KITAP VEYA UYE BULUNAMADI.TEKRAR KONTROL EDINIZ!");
+            }
+break;
     }
 
 }

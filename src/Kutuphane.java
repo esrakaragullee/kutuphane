@@ -44,13 +44,13 @@ public class Kutuphane {
    public void kitapListele(){
        for(int i=0;i< kitaplar.size();i++){
            Kitap k=kitaplar.get(i);
-           System.out.println(k);
+           System.out.println("BASLIK: "+k.getBaslik()+" ISBN: "+k.getISBN());
        }
    }
    public void uyeListele() {
        for(int i=0;i< uyeler.size();i++)                       {
            Uye uye=uyeler.get(i);
-           System.out.println(uye);
+           System.out.println("ISIM: "+uye.getIsim()+" TC: "+uye.getTC());
        }
    }
    public void oduncVer(Kitap kitap,Uye uye){
@@ -62,5 +62,6 @@ else {
     System.out.println("ODUNC VERME ISLEMI BASARISIZ!");
 }
    }
+
 
 }
